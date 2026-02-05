@@ -1,0 +1,25 @@
+.galeria{
+    margin: 2rem;
+    height: 20em;
+    gap: 0.5em;
+    display: flex;   
+}
+
+.galeria div{
+    flex: 1;
+    background-size: cover;
+    background-position: center;
+    transition: all 1s cubic-bezier(.68,.14,0,1.03);
+}
+
+.galeria div:hover{
+    flex: 5;
+}
+
+.galeria:hover div:not(:hover){
+    filter: grayscale(100%);
+    filter: opacity(60%);
+}
+
+/* cursor: url(./img/11zon_letraC.cur), default; (deixa o cursor personalizado se o arquivo for .cur*/
+

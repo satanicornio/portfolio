@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="projeto4.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vídeos</title>
+</head>
+
+<body>
+
+    <section class="hero-section" id="hero">
+        <div class="video-backgroud">
+            <video autoplay muted loop id="bgVideo">
+                <source src="https://cdn.pixabay.com/video/2022/11/03/137614-767056227_large.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="hero-content">
+            <h1>O Futuro será dos felinos</h1>
+            <p>Realize os desejos do seu gato com os nossos produtos</p>
+
+            <a href="#videos" class="cta-button">Descubra mais</a>
+        </div>
+    </section>
+
+
+    <section class="videos-section" id="videos">
+
+        <h2> Nossos Destaques</h2>
+
+        <div class="video-gallery">
+
+
+            <div class="video-frame"
+                data-video-url="https://cdn.pixabay.com/video/2022/11/03/137613-767056221_large.mp4">
+                <img src="https://cdn.pixabay.com/photo/2021/12/12/15/00/cat-6865359_960_720.jpg" alt="">
+                <div class="overlay">Clique para assistir</div>
+            </div>
+
+            <div class="video-frame"
+                data-video-url="https://cdn.pixabay.com/video/2022/12/08/142182-779482391_large.mp4">
+                <img src="https://cdn.pixabay.com/photo/2020/11/30/10/02/cat-5790514_1280.jpg" alt="">
+                <div class="overlay">Clique para assistir</div>
+            </div>
+
+            <div class="video-frame"
+                data-video-url="https://cdn.pixabay.com/video/2022/12/20/143661-784138089_large.mp4">
+                <img src="https://cdn.pixabay.com/photo/2021/12/29/23/05/christmas-6902934_1280.jpg" alt="">
+                <div class="overlay">Clique para assistir</div>
+            </div>
+
+            <div class="video-frame"
+                data-video-url="https://cdn.pixabay.com/video/2022/11/03/137615-767056235_large.mp4">
+                <img src="https://cdn.pixabay.com/photo/2021/12/12/19/15/christmas-6865901_1280.jpg" alt="">
+                <div class="overlay">Clique para assistir</div>
+            </div>
+
+
+        </div>
+
+    </section>
+
+    <section class="map-section" id="mapa">
+        <h2>Onde Estamos</h2>
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d234125.0212642879!2d-46.945435775!3d-23.525183599999973!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce57fd7fa4548d%3A0x67c4a612f35d6fc6!2sPetz%20Pompeia!5e0!3m2!1sen!2sbr!4v1765580938176!5m2!1sen!2sbr"
+            width="800" height="600" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </section>
+
+    <div class="video-spinningCat">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/IxX_QHay02M?si=OvuMt46zqbQ0Oqdg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <!-- Modal para Reprodução de Vídeo -->
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <!-- O iframe do vídeo será injetado aqui pelo JavaScript -->
+            <iframe id="modalVideoFrame" width="100%" height="100%" src="" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+
+
+
+</body>
+
+</html>
